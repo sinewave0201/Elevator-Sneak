@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dff2d470d2bdbbd4ea3db1789368bf1a, type: 3}
   m_Name: Terrified junior cleaner
   m_EditorClassIdentifier: Assembly-CSharp::DialogueConversation
-  defaultCharacter: {fileID: 0}
+  defaultCharacter: {fileID: 11400000, guid: a8f426dabe516093cd2f72a16db485e5, type: 2}
   startNodeId: start
   nodes:
   - id: start
     speakerNameSource: 0
     speakerName: Terrified Junior Cleaner
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a8f426dabe516093cd2f72a16db485e5, type: 2}
     dialogueLines:
     - text: Stay away from me!
       voice: 0
@@ -53,7 +53,7 @@ MonoBehaviour:
   - id: app
     speakerNameSource: 0
     speakerName: Terrified Junior Cleaner
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a8f426dabe516093cd2f72a16db485e5, type: 2}
     dialogueLines:
     - text: "Please\u2026I have nothing\u2026they already took it all away\u2026"
       voice: 0
@@ -77,7 +77,7 @@ MonoBehaviour:
   - id: fin
     speakerNameSource: 0
     speakerName: Terrified Junior Cleaner
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a8f426dabe516093cd2f72a16db485e5, type: 2}
     dialogueLines:
     - text: "Just leave me alone\u2026 *sob*"
       voice: 0

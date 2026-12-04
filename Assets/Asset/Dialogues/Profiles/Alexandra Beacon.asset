@@ -13,11 +13,17 @@ MonoBehaviour:
   m_Name: Alexandra Beacon
   m_EditorClassIdentifier: Assembly-CSharp::DialogueCharacterProfile
   displayNameSource: 0
+<<<<<<< Updated upstream
   displayName: Alexandra
   caseNumber: CASE # INT-00-0000 / CLASSIFIED
   employeeId: CLASSIFIED
+=======
+  displayName: Alexandra B.
+  caseNumber: CASE # INT-00-0000 / CLASSIFIED
+  employeeId: CRUELLA54
+>>>>>>> Stashed changes
   department: Intelligence
   clearance: CLASSIFIED
   status: ACTIVE
   suspicion: 65
-  portrait: {fileID: 0}
+  portrait: {fileID: -7882120797060364762, guid: 380d422941ce49c48a921b1646b2cf65, type: 3}

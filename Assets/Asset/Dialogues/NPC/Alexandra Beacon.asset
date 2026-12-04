@@ -18,7 +18,7 @@ MonoBehaviour:
   - id: start
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "New promotion huh? I\u2019ve never seen your face before."
       voice: 0
@@ -41,7 +41,7 @@ MonoBehaviour:
   - id: department
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: I feel that.
       voice: 0
@@ -100,7 +100,7 @@ MonoBehaviour:
   - id: cyber_promoted
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "Oh? And\u2026you got promoted?"
       voice: 0
@@ -123,7 +123,7 @@ MonoBehaviour:
   - id: cyber_surprised
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "No, I\u2019m just surprised. "
       voice: 0
@@ -159,7 +159,7 @@ MonoBehaviour:
   - id: cyber_come
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "Haha indeed. I\u2019m afraid you\u2019re going to have to come with
         me."
@@ -183,7 +183,7 @@ MonoBehaviour:
   - id: cyber_identity
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "Allow me to introduce myself. I\u2019m Alexandra, an officer in the
         intelligence department. "
@@ -243,7 +243,7 @@ MonoBehaviour:
   - id: rd_abandoned
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "The mistletoe project? Wasn\u2019t that abandoned 7 years ago?"
       voice: 0
@@ -288,7 +288,7 @@ MonoBehaviour:
   - id: rd_result
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "Oh, you\u2019re funny. You\u2019ve got the same charm as those shut-ins
         at R&D."
@@ -319,7 +319,7 @@ MonoBehaviour:
   - id: int_urgent
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: Oh? Must be urgent then.
       voice: 0
@@ -343,7 +343,7 @@ MonoBehaviour:
   - id: int_no_investigation
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "Oh my, the cleaners? I didn\u2019t realize there was an ongoing investigation
         into them."
@@ -391,7 +391,7 @@ MonoBehaviour:
   - id: int_result
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "What a caring soul you are. It\u2019s rare for anyone in intelligence
         to truly care about anyone besides themselves."
@@ -422,7 +422,7 @@ MonoBehaviour:
   - id: over_confirm
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "You\u2019re\u2026in oversight?"
       voice: 0
@@ -445,7 +445,7 @@ MonoBehaviour:
   - id: over_floor
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "\u2026and you\u2026you\u2019re going to the 20th floor of cybersecurity?
         To\u2026switch uniforms?"
@@ -469,7 +469,7 @@ MonoBehaviour:
   - id: over_threat
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: 'Gosh. I should have met you earlier and learned about this mysterious
         new uniform supplies closet on the 20th floor. '
@@ -531,7 +531,7 @@ MonoBehaviour:
   - id: over_result
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "\u2026You didn\u2019t think your stupid excuse actually made any sense,
         did you?"
@@ -555,7 +555,7 @@ MonoBehaviour:
   - id: rd_requirement_failed
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "R&D? You don\u2019t sound very sure of that."
       voice: 0
@@ -578,7 +578,7 @@ MonoBehaviour:
   - id: int_requirement_failed
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: "An investigation? Interesting. You don\u2019t have the clearance to
         sell that story."
@@ -602,7 +602,7 @@ MonoBehaviour:
   - id: over_requirement_failed
     speakerNameSource: 0
     speakerName: Alexandra Beacon
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: a19e82cf06ba4e9783d2a8e44b2daf01, type: 2}
     dialogueLines:
     - text: No watcher uniform, no oversight. Try another lie.
       voice: 0
