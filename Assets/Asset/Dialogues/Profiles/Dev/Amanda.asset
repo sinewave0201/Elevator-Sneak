@@ -17,7 +17,7 @@ MonoBehaviour:
   caseNumber: CASE # HR-00-0000 / REVIEW PENDING
   employeeId: UNLISTED
   department: UNKNOWN
-  clearance: LEVEL 00
+  clearance: LEVEL 00 - 60
   status: ACTIVE
   suspicion: 18
   portrait: {fileID: 0}

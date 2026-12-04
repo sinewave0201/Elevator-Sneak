@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dff2d470d2bdbbd4ea3db1789368bf1a, type: 3}
   m_Name: Cleaner bullies
   m_EditorClassIdentifier: Assembly-CSharp::DialogueConversation
-  defaultCharacter: {fileID: 0}
+  defaultCharacter: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
   startNodeId: start
   nodes:
   - id: start
     speakerNameSource: 0
     speakerName: Cleaner Bullies
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
     dialogueLines:
     - text: What are you looking at?
       voice: 0
@@ -64,7 +64,7 @@ MonoBehaviour:
   - id: oversight_surrounded
     speakerNameSource: 0
     speakerName: Cleaner Bullies
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
     dialogueLines:
     - text: "Hey listen. We\u2019ve got you surrounded. You really think you can
         do anything against us?"
@@ -125,7 +125,7 @@ MonoBehaviour:
   - id: oversight_grievance
     speakerNameSource: 0
     speakerName: Cleaner Bullies
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
     dialogueLines:
     - text: "\u2026We\u2019ve had enough of you creepers! "
       voice: 0
@@ -231,7 +231,7 @@ MonoBehaviour:
   - id: oversight_concede
     speakerNameSource: 0
     speakerName: Cleaner Bullies
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
     dialogueLines:
     - text: "\u2026We\u2019ll concede for now. Don\u2019t think this is over."
       voice: 0
@@ -256,7 +256,7 @@ MonoBehaviour:
   - id: violence_hit
     speakerNameSource: 0
     speakerName: Cleaner Bullies
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
     dialogueLines:
     - text: Huh?
       voice: 0
@@ -310,7 +310,7 @@ MonoBehaviour:
   - id: violence_retaliate
     speakerNameSource: 0
     speakerName: Cleaner Bullies
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
     dialogueLines:
     - text: "You\u2019ll pay for this! Get him!"
       voice: 0
@@ -365,7 +365,7 @@ MonoBehaviour:
   - id: oversight_requirement_failed
     speakerNameSource: 0
     speakerName: Cleaner Bullies
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
     dialogueLines:
     - text: "You\u2019re no watcher. Get lost."
       voice: 0
@@ -389,7 +389,7 @@ MonoBehaviour:
   - id: violence_requirement_failed
     speakerNameSource: 0
     speakerName: Cleaner Bullies
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: c4b0e2f67a1d4c5f9a8b3e6d2f704191, type: 2}
     dialogueLines:
     - text: What are you going to do without a weapon?
       voice: 0

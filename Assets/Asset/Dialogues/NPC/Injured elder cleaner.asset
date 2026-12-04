@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dff2d470d2bdbbd4ea3db1789368bf1a, type: 3}
   m_Name: Injured elder cleaner
   m_EditorClassIdentifier: Assembly-CSharp::DialogueConversation
-  defaultCharacter: {fileID: 0}
+  defaultCharacter: {fileID: 11400000, guid: d5c1f3a78b2e4d609a9c4f7e3a8152b2, type: 2}
   startNodeId: start
   nodes:
   - id: start
     speakerName: Injured elder cleaner
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: d5c1f3a78b2e4d609a9c4f7e3a8152b2, type: 2}
     dialogueLines:
     - text: "\u2026I want\u2026donuts\u2026"
     options:
@@ -28,7 +28,7 @@ MonoBehaviour:
     flagsToSet: 
   - id: give broken broomstick
     speakerName: Injured elder cleaner
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: d5c1f3a78b2e4d609a9c4f7e3a8152b2, type: 2}
     dialogueLines:
     - text: ....zzzzz......
     options:

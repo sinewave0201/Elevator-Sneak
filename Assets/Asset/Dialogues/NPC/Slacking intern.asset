@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dff2d470d2bdbbd4ea3db1789368bf1a, type: 3}
   m_Name: Slacking intern
   m_EditorClassIdentifier: Assembly-CSharp::DialogueConversation
-  defaultCharacter: {fileID: 0}
+  defaultCharacter: {fileID: 11400000, guid: f7e315c9ad405f82bc1e61905ca374d4, type: 2}
   startNodeId: start
   nodes:
   - id: start
     speakerNameSource: 0
     speakerName: Slacking intern
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: f7e315c9ad405f82bc1e61905ca374d4, type: 2}
     dialogueLines:
     - text: urgh!
       voice: 0
@@ -67,7 +67,7 @@ MonoBehaviour:
   - id: identity
     speakerNameSource: 0
     speakerName: Slacking intern
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: f7e315c9ad405f82bc1e61905ca374d4, type: 2}
     dialogueLines:
     - text: I'm an intern in the AI security department.
       voice: 1
@@ -106,7 +106,7 @@ MonoBehaviour:
   - id: Scared
     speakerNameSource: 0
     speakerName: Slacking intern
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: f7e315c9ad405f82bc1e61905ca374d4, type: 2}
     dialogueLines:
     - text: You are not gonna tell my team lead, right?
       voice: 1

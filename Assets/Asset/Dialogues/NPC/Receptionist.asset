@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dff2d470d2bdbbd4ea3db1789368bf1a, type: 3}
   m_Name: Receptionist
   m_EditorClassIdentifier: Assembly-CSharp::DialogueConversation
-  defaultCharacter: {fileID: 0}
+  defaultCharacter: {fileID: 11400000, guid: e6d204b89c3f4e71ab0d508f4b9263c3, type: 2}
   startNodeId: start
   nodes:
   - id: start
     speakerNameSource: 0
     speakerName: Receptionist
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: e6d204b89c3f4e71ab0d508f4b9263c3, type: 2}
     dialogueLines:
     - text: "\u2026Hey new kid. You know you don\u2019t have access, right? "
       voice: 0
@@ -41,7 +41,7 @@ MonoBehaviour:
   - id: 1
     speakerNameSource: 0
     speakerName: Receptionist
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: e6d204b89c3f4e71ab0d508f4b9263c3, type: 2}
     dialogueLines:
     - text: " Did you not go to new hire orientation? \r "
       voice: 0
@@ -100,7 +100,7 @@ MonoBehaviour:
   - id: 5
     speakerNameSource: 0
     speakerName: Receptionist
-    characterProfile: {fileID: 0}
+    characterProfile: {fileID: 11400000, guid: e6d204b89c3f4e71ab0d508f4b9263c3, type: 2}
     dialogueLines:
     - text: "Kid, I can\u2019t open the damn elevator for you. You can only use it
         if you have the right clearance.\r"
