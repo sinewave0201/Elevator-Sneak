@@ -1,9 +1,15 @@
 using System;
+<<<<<<< HEAD
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+=======
+using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
+>>>>>>> origin/main
 
 public class taskUIManager : MonoBehaviour
 {
@@ -31,8 +37,15 @@ public class taskUIManager : MonoBehaviour
         {
             if (subTaskList.Count == 0)
                 return string.Empty;
+<<<<<<< HEAD
             if (currentSubTaskIndex >= subTaskList.Count)
                 return completedText;
+=======
+
+            if (currentSubTaskIndex >= subTaskList.Count)
+                return completedText;
+
+>>>>>>> origin/main
             return subTaskList[currentSubTaskIndex].Name;
         }
 
@@ -40,6 +53,10 @@ public class taskUIManager : MonoBehaviour
         {
             while (currentSubTaskIndex < subTaskList.Count && subTaskList[currentSubTaskIndex].IsComplete)
                 currentSubTaskIndex++;
+<<<<<<< HEAD
+=======
+
+>>>>>>> origin/main
             return currentSubTaskIndex;
         }
     }
@@ -49,6 +66,7 @@ public class taskUIManager : MonoBehaviour
     [SerializeField] private TMP_Text subTaskTxt;
     [SerializeField] private MainTaskTracker mainTask = new MainTaskTracker();
 
+<<<<<<< HEAD
     [Header("Polish")]
     [SerializeField] private Color accentColor = new Color(1f, 0.82f, 0.18f, 1f);
     [SerializeField] private Color panelColor = new Color(0.035f, 0.04f, 0.045f, 0.88f);
@@ -70,6 +88,16 @@ public class taskUIManager : MonoBehaviour
 
         UpdateSubTask();
         StartCoroutine(PlayEntrance());
+=======
+    private int displayedSubTaskIndex = -1;
+
+    private void Start()
+    {
+        if (mainTaskTxt != null)
+            mainTaskTxt.text = mainTask.Name;
+
+        UpdateSubTask();
+>>>>>>> origin/main
     }
 
     private void Update()
@@ -77,6 +105,7 @@ public class taskUIManager : MonoBehaviour
         UpdateSubTask();
     }
 
+<<<<<<< HEAD
     private void BuildPolishedLayout()
     {
         taskRoot = mainTaskTxt != null ? mainTaskTxt.rectTransform.parent as RectTransform : null;
@@ -233,6 +262,8 @@ public class taskUIManager : MonoBehaviour
             accentBar.localScale = Vector3.one;
     }
 
+=======
+>>>>>>> origin/main
     private void UpdateSubTask()
     {
         PlayerDataManager manager = PlayerDataManager.Instance;
@@ -249,6 +280,7 @@ public class taskUIManager : MonoBehaviour
             return;
 
         displayedSubTaskIndex = index;
+<<<<<<< HEAD
         bool complete = string.Equals(mainTask.GetSubTaskText(index), "Complete", StringComparison.OrdinalIgnoreCase);
         subTaskTxt.text = complete ? "OBJECTIVE COMPLETE" : mainTask.GetSubTaskText(index).ToUpperInvariant();
         subTaskTxt.color = new Color(0.025f, 0.025f, 0.03f, 1f);
@@ -296,3 +328,8 @@ public class taskUIManager : MonoBehaviour
     }
 }
 
+=======
+        subTaskTxt.text = mainTask.GetSubTaskText(index);
+    }
+}
+>>>>>>> origin/main

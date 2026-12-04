@@ -15,13 +15,18 @@ public class SceneChangeInteractionEditor : Editor
 
         EditorGUILayout.Space();
 
-        string[] sceneNames = new string[SceneManager.sceneCountInBuildSettings];
+        int sceneCount = SceneManager.sceneCountInBuildSettings;
+        string[] sceneNames = new string[sceneCount + 3];
 
-        for (int i = 0; i < sceneNames.Length; i++)
+        for (int i = 0; i < sceneCount; i++)
         {
             string path = SceneUtility.GetScenePathByBuildIndex(i);
             sceneNames[i] = System.IO.Path.GetFileNameWithoutExtension(path);
         }
+
+        sceneNames[sceneCount] = "Go Back";
+        sceneNames[sceneCount + 1] = "Next Level";
+        sceneNames[sceneCount + 2] = "Previous Level";
 
         int currentIndex = serializedObject
             .FindProperty("sceneIndex").intValue;

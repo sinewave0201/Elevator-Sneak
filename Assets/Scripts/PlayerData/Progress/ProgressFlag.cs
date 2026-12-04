@@ -2,6 +2,10 @@ public enum ProgressFlag
 {
     None,
     SpokeToGuard,
-    WorkUniformObtained,
-    ElevatorAccessGranted
+    watcherUniformObtained,
+    ElevatorAccessGranted,
+    SpokeToWorriedResearcherWhileInvestigating,
+    PassedCleanerInterrogationCheck,
+    TalkedToCleanerBullies,
+    TalkedToInjuredCleaner
 }

@@ -71,7 +71,18 @@
                 {
                     "name": "",
                     "id": "61867dc1-f598-4a42-a201-457af852ab16",
-                    "path": "<Keyboard>/e",
+                    "path": "<Keyboard>/f",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Interact",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "01131f44-8ad5-4e66-88c6-79d818a8ee76",
+                    "path": "<Mouse>/leftButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -83,6 +94,17 @@
                     "name": "",
                     "id": "1bb8e3e6-6328-41cd-86ea-e53a09b83f0e",
                     "path": "<Keyboard>/f",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Dialogue",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "8d939882-3db0-45ff-ad26-cc77bca232da",
+                    "path": "<Mouse>/leftButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
