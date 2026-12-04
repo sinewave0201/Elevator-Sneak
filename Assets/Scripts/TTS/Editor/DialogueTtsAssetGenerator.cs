@@ -71,19 +71,18 @@ namespace Unity.InferenceEngine.Samples.TTS.Editor
             s_IsProcessing = true;
             var paths = s_QueuedAssets.ToArray();
             s_QueuedAssets.Clear();
+            var progressId = -1;
 
             try
             {
+                progressId = Progress.Start("Generating dialogue speech");
                 using var session = new GenerationSession();
                 for (var i = 0; i < paths.Length; i++)
                 {
                     var conversation = AssetDatabase.LoadAssetAtPath<DialogueConversation>(paths[i]);
                     if (conversation == null) continue;
 
-                    EditorUtility.DisplayProgressBar(
-                        "Generating dialogue speech",
-                        conversation.name,
-                        paths.Length == 0 ? 1f : (float)i / paths.Length);
+                    Progress.Report(progressId, i, paths.Length, conversation.name);
                     await ProcessConversation(conversation, paths[i], session);
                 }
             }
@@ -93,7 +92,7 @@ namespace Unity.InferenceEngine.Samples.TTS.Editor
             }
             finally
             {
-                EditorUtility.ClearProgressBar();
+                if (progressId >= 0) Progress.Remove(progressId);
                 s_IsProcessing = false;
                 if (s_QueuedAssets.Count > 0 && !s_IsScheduled)
                 {
