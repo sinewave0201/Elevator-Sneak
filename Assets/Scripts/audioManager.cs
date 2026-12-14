@@ -61,6 +61,8 @@ public class audioManager : MonoBehaviour
     private AudioSource sfxSource;
     private int activeIndex;
     private Coroutine fadeRoutine;
+    private Coroutine loadMusicRoutine;
+    private int musicRequestId;
     private bool waitingForCue;
     private bool stopSfxOnSceneLoad;
     private Coroutine sfxFadeRoutine;
@@ -225,6 +227,7 @@ public class audioManager : MonoBehaviour
     // Fades the music out and keeps it silent, even across scene loads, until Play() is called.
     public void StopMusic()
     {
+        CancelPendingMusicLoad();
         waitingForCue = true;
         hasCurrentEntry = false;
         FadeTo(null);
@@ -248,6 +251,7 @@ public class audioManager : MonoBehaviour
         AudioSource current = sources[activeIndex];
         if (current.clip == clip && current.isPlaying)
         {
+            CancelPendingMusicLoad();
             // Already the current song: just make sure it is fading in, not out (e.g. right after StopMusic()).
             if (current.volume < musicVolume || fadeRoutine != null)
                 FadeTo(current);
@@ -258,19 +262,68 @@ public class audioManager : MonoBehaviour
         AudioSource next = sources[nextIndex];
 
         // If the next source is still fading out this same clip, fade it back in instead of restarting it.
-        if (next.clip != clip || !next.isPlaying)
+        if (next.clip == clip && next.isPlaying)
         {
-            // The music files don't preload, so load the data before playing.
-            if (clip.loadState != AudioDataLoadState.Loaded)
-                clip.LoadAudioData();
-
-            next.clip = clip;
-            next.volume = 0f;
-            next.Play();
-            next.time = 0f;
+            CancelPendingMusicLoad();
+            activeIndex = nextIndex;
+            FadeTo(next);
+            return;
         }
-        activeIndex = nextIndex;
+
+        // Music is intentionally imported without Preload Audio Data. In a player build the clip is
+        // genuinely unloaded at startup, unlike the Editor where it is often already cached. Wait for
+        // LoadAudioData to finish before calling Play, otherwise a clean build can start in silence.
+        CancelPendingMusicLoad();
+        int requestId = musicRequestId;
+        loadMusicRoutine = StartCoroutine(LoadAndPlayMusic(entry, nextIndex, requestId));
+    }
+
+    private IEnumerator LoadAndPlayMusic(AudioList entry, int sourceIndex, int requestId)
+    {
+        AudioClip clip = entry.clip;
+        if (clip.loadState == AudioDataLoadState.Unloaded && !clip.LoadAudioData())
+        {
+            Debug.LogError($"audioManager: failed to begin loading music clip \"{clip.name}\".");
+            loadMusicRoutine = null;
+            yield break;
+        }
+
+        // Always yield once so StartCoroutine can assign loadMusicRoutine before this method completes.
+        yield return null;
+        while (clip.loadState == AudioDataLoadState.Loading)
+            yield return null;
+
+        if (requestId != musicRequestId)
+            yield break;
+
+        loadMusicRoutine = null;
+        if (clip.loadState != AudioDataLoadState.Loaded)
+        {
+            Debug.LogError($"audioManager: music clip \"{clip.name}\" could not be loaded (state: {clip.loadState}).");
+            yield break;
+        }
+
+        AudioSource next = sources[sourceIndex];
+        next.clip = clip;
+        next.loop = false;
+        next.volume = 0f;
+        next.time = 0f;
+        next.Play();
+
+        activeIndex = sourceIndex;
+        currentEntry = entry;
+        hasCurrentEntry = true;
         FadeTo(next);
+    }
+
+    private void CancelPendingMusicLoad()
+    {
+        musicRequestId++;
+        if (loadMusicRoutine == null)
+            return;
+
+        StopCoroutine(loadMusicRoutine);
+        loadMusicRoutine = null;
     }
 
     private void Update()
